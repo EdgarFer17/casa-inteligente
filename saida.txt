@@ -1,0 +1,98 @@
+=== Passo 1: Início (tudo desligado) ===
+Casa (0 W)
+  Térreo (0 W)
+    Sala (0 W)
+      Lâmpada da sala [desligado]
+      TV da sala [desligado]
+    Cozinha (0 W)
+      Lâmpada da cozinha [desligado]
+  Andar superior (0 W)
+    Quarto (0 W)
+      Lâmpada do quarto [desligado]
+      Ar do quarto [desligado]
+Consumo total: 0 W
+
+=== Passo 2: pressionar(0) -> Ligar a sala ===
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Consumo total: 110 W
+
+=== Passo 3: pressionar(1) -> Ligar a lâmpada da cozinha ===
+Painel: consumo total = 120 W
+Consumo total: 120 W
+
+=== Passo 4: pressionar(2) -> Cena "Boa noite" ===
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+ALERTA: consumo total (1200 W) ultrapassou o limite de 1000 W!
+Temperatura do ar: 22 °C
+Consumo total: 1200 W
+
+=== Passo 5: desfazer() ===
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Temperatura do ar: 24 °C
+Consumo total: 120 W
+
+=== Passo 6: refazer() ===
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+ALERTA: consumo total (1200 W) ultrapassou o limite de 1000 W!
+Temperatura do ar: 22 °C
+Consumo total: 1200 W
+
+=== Passo 7: pressionar(3) -> Ajustar o ar para 18 °C ===
+Temperatura do ar: 18 °C
+Consumo total: 1200 W
+
+=== Passo 8: desfazer() ===
+Temperatura do ar: 22 °C
+Consumo total: 1200 W
+
+=== Passo 9: desfazer() -> Cena "Boa noite" desfeita ===
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Temperatura do ar: 24 °C
+Consumo total: 120 W
+
+=== Passo 10: desfazer() duas vezes ===
+Painel: consumo total = 110 W
+Painel: consumo total = 100 W
+Painel: consumo total = 0 W
+Consumo total: 0 W
+
+=== Passo 11: desfazer() (pilha vazia) ===
+Aviso: não há nada para desfazer.
+Consumo total: 0 W
+
+=== Log de Eventos ===
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da cozinha: desligado
+Lâmpada da sala: desligado
+TV da sala: desligado
